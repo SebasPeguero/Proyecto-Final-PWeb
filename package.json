@@ -1,0 +1,22 @@
+{
+  "name": "proyecto-final-pweb-muro-interactivo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Proyecto Final Programacion Web ITLA - Opcion 1: Muro Interactivo con React (ES6) y Firebase",
+  "author": "Sebastian Peguero (20251172)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^11.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
+  }
+}
